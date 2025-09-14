@@ -7,6 +7,9 @@ from dotenv import load_dotenv
 from flask import jsonify
 import os
 from face_utils import extract_face, convert_image_to_vector, validate_student_face
+import transformers, tf_keras
+
+
 
 
 app = Flask(__name__)
